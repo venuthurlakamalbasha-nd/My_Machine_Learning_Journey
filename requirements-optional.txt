@@ -1,0 +1,7 @@
+-r requirements.txt
+xgboost>=2.0
+flask>=3.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+streamlit>=1.35
